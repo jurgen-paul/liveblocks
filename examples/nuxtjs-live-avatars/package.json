@@ -13,8 +13,8 @@
     "@liveblocks/client": "^0.18.5",
     "@liveblocks/node": "^0.18.5",
     "core-js": "^3.9.1",
-    "express": "^4.17.1",
-    "nuxt": "^2.15.3"
+    "express": "^4.22.1",
+    "nuxt": "^4.3.1"
   },
   "devDependencies": {
     "@nuxtjs/tailwindcss": "^4.1.2",
